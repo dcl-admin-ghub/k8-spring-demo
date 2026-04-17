@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Demo
+  # config:
+  #   import:
+  #   - optional:file:.env[.properties]
+
+NAME: ${NAME}
