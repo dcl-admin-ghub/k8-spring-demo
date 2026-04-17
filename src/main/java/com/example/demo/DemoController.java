@@ -16,7 +16,7 @@ public class DemoController {
 	@GetMapping("/health")
 	public String getHealth()
 	{
-		return name;
+		return "Hai "+name;
 	}
 	
 }
